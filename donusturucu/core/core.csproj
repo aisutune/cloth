@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><NoWarn>$(NoWarn);CS0618;CS1591;CS0168;CS0219;CS0649;CS0169;CS0414;SYSLIB0050;SYSLIB0051;SYSLIB0003;SYSLIB0011;SYSLIB0021;SYSLIB0022;SYSLIB0023;CA2022</NoWarn>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo><AssemblyName>CodeWalker.Core</AssemblyName><LangVersion>latest</LangVersion><Nullable>disable</Nullable><ImplicitUsings>disable</ImplicitUsings>
+    <DefineConstants>$(DefineConstants);NETSTANDARD1_1;NETSTANDARD;NETSTANDARD2_0</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../CodeWalker/CodeWalker.Core/**/*.cs" Exclude="../../CodeWalker/CodeWalker.Core/obj/**;../../CodeWalker/CodeWalker.Core/Properties/AssemblyInfo.cs"/>
+    <Compile Include="../../SharpDX/Source/SharpDX.Mathematics/**/*.cs" Exclude="../../SharpDX/Source/SharpDX.Mathematics/Properties/*.cs"/>
+    <Compile Include="../../SharpDX/Source/SharpDX/Mathematics/Interop/*.cs"/><Compile Include="../../SharpDX/Source/SharpDX/Size2*.cs"/>
+<Compile Include="shim.cs"/>
+<EmbeddedResource Include="../../CodeWalker/CodeWalker.Core/Resources/magic.dat"/>
+  </ItemGroup>
+</Project>

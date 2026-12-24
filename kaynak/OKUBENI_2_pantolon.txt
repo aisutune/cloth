@@ -1,0 +1,6 @@
+PUSULA kaynak dosyalar, parca 2/2: PANTOLON (lowr)
+Tek basina acilir. Parca 1 (ceket) ile ayni yere cikarirsan ikisi "kaynak" klasorunde birlesir.
+trousers.obj           model (UV ve normal dahil)
+dokular/trousers_a-d   renkler: a Gece, b Kum, c Cam, d Kul
+dokular/trousers_n, _s normal ve specular
+codewalker_xml/        Sollumz veya CodeWalker icin XML + DDS

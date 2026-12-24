@@ -1,0 +1,25 @@
+PUSULA - polar ceket + kargo pantolon (GTA V / FiveM, mp_m_freemode_01)
+
+KURULUM (FiveM)
+1. pusula_kiyafet klasorunu sunucunun resources klasorune kopyala.
+2. server.cfg dosyasina ekle:  ensure pusula_kiyafet
+3. Sunucuyu ve oyunu yeniden baslat.
+4. Oyunda F8 veya sohbetten:
+     /pusulamodel   -> test icin erkek MP modeline gecer
+     /pusula 0      -> Gece   (1 Kum, 2 Cam, 3 Kul)
+
+Giyim menulerinde (illenium-appearance, qb-clothing vb.) ceket ve pantolon
+listesinin en sonunda, yeni parca olarak gorunur.
+
+AYAR
+- Eller ya da bilekler yanlis gorunurse client.lua icindeki TORSO degerini
+  1, 4 veya 6 yap.
+- Dosya adlarini degistirme: "mp_m_freemode_01_pusula^" oneki .ymt ile eslesir.
+
+TEK OYUNCULU
+- Bu paket FiveM icindir. OpenIV ile mevcut bir parcanin yerine koyacaksan
+  .ydd ve .ytd dosyalarini degistirecegin parcanin adina gore yeniden
+  adlandir. .ytd icindeki doku adini da ayni ada cevir.
+
+KAYNAK
+- kaynak/ : OBJ modeller, PNG dokular, CodeWalker XML (Sollumz ile acilir).

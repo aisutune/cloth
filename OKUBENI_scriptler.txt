@@ -1,0 +1,8 @@
+PUSULA uretim hatti (GTA V freemode kiyafeti)
+1. Klasoru /opt/pusula olarak yerlestir (yollar buna gore yazildi).
+2. Portre fotografini girdi/portre.png olarak koy. Fotograf bu pakete bilerek eklenmedi.
+   Yeni fotografta emb.py icindeki "poly" (kisi konturu), "hole" ve ten elipsi degerleri degismeli.
+3. ./00_kurulum.sh   araclar + CodeWalker derlemesi + referans olcum dosyalari
+4. ./01_uret.sh      model, doku, SOL/SAG testler, oyun dosyalari, blueprint
+Deneme: Ubuntu 24.04, Python 3.13, 2 cekirdek. Kemik/olcu tablosu ve hata listesi icin brief'e bak.
+an.py ve sl.py (donusturucu/) yeni bir ped icin referans olcumu cikarir.

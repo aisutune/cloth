@@ -1,0 +1,8 @@
+PUSULA kaynak dosyalar, parca 1/2: CEKET (jbib) + nakis portre
+Tek basina acilir. Parca 2 (pantolon) ile ayni yere cikarirsan ikisi "kaynak" klasorunde birlesir.
+jacket.obj             model (UV ve normal dahil)
+dokular/jacket_a-d     renkler: a Gece, b Kum, c Cam, d Kul
+dokular/jacket_n, _s   normal ve specular
+dokular/nakis_portre   nakis, saydam arka plan
+codewalker_xml/        Sollumz veya CodeWalker icin XML + DDS
+Not: portre, jacket_a-d ve nakis_portre dosyalarinda gorunur.
